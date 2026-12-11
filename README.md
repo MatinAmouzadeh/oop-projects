@@ -1,5 +1,9 @@
 # OOP Projects
 
+**[فارسی](#فارسی) · [English](#english)**
+
+**شروع سریع / Quick navigation:** [JavaFX Calculator](./javafx-calculator/) · [JavaFX Paint App](./javafx-paint-app/) · [Improved Java Game](./improved-java-game/)
+
 ## فارسی
 
 ### معرفی
